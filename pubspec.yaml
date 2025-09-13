@@ -1,0 +1,37 @@
+name: practice_2
+description: "A new Flutter project."
+publish_to: "none"
+version: 0.1.0
+
+environment:
+  sdk: ^3.6.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  # export file as pdf
+  flutter_to_pdf: ^0.4.1
+  path_provider: ^2.1.5
+  printing: ^5.14.2
+  pdf: ^3.11.3
+  # chip input
+  simple_chips_input: ^1.2.2
+  # segement
+  flutter_advanced_segment: ^3.1.0
+  # sagement tap
+  animated_segmented_tab_control: ^2.0.0
+  # flexible dropdown
+  flexible_dropdown: ^1.0.7
+  #
+  buttons_tabbar: ^1.3.15
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/
